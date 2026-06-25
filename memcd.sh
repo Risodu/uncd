@@ -1,0 +1,4 @@
+echo "$PWD" >> "$UNCD_HISTORY_FILE"
+tail -n 100 < "$UNCD_HISTORY_FILE" > "$UNCD_HISTORY_BUFFER"
+cat < "$UNCD_HISTORY_BUFFER" > "$UNCD_HISTORY_FILE"
+builtin cd "$1"

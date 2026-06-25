@@ -1,0 +1,3 @@
+builtin cd $(tail -n 1 "$UNCD_HISTORY_FILE")
+head -n -1 < "$UNCD_HISTORY_FILE" > "$UNCD_HISTORY_BUFFER"
+cat < "$UNCD_HISTORY_BUFFER" > "$UNCD_HISTORY_FILE"
